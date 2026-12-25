@@ -1,0 +1,27 @@
+title: Xuan Khoi Nguyen
+description: AI and quantum computing researcher, marketer and developer in Ho Chi Minh City
+url: "https://khoinguyenvn48.github.io"
+baseurl: ""
+lang: en
+author: Xuan Khoi Nguyen
+
+theme: jekyll-theme-modernist
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope: { path: "", type: pages }
+    values: { layout: default }
+
+# Order of the links in the site menu
+menu:
+  - { title: Home, url: / }
+  - { title: About, url: /about/ }
+  - { title: Research, url: /research/ }
+  - { title: Projects, url: /projects/ }
+  - { title: Experience, url: /experience/ }
+  - { title: Skills, url: /skills/ }
+  - { title: Contact, url: /contact/ }
+
+exclude: [Gemfile, Gemfile.lock, README.md, vendor]

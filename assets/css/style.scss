@@ -1,0 +1,32 @@
+---
+---
+
+@import "jekyll-theme-modernist";
+
+body { font-size: 16px; font-weight: 400; color: #444; }
+section { font-size: 16px; padding: 24px 28px; a { text-decoration: underline; } }
+section h2 { margin-top: 32px; font-size: 21px; }
+section li { margin-bottom: 8px; }
+section table td:first-child { white-space: nowrap; vertical-align: top; }
+
+header {
+  padding: 20px 28px;
+  p { width: auto; font-size: 15px; color: #4b6072; }
+  .site-title { font-size: 26px; font-weight: 700; line-height: 1.2; margin-bottom: 4px; }
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 0 18px;
+  background: #2a6cb0;
+  a { padding: 11px 10px; font-size: 15px; color: #fff; }
+  a:hover, a:focus { background: #1f5690; }
+  a[aria-current] { background: #174572; font-weight: 700; }
+}
+
+@media screen and (max-width: 580px) {
+  section, header { padding-left: 18px; padding-right: 18px; }
+  nav { padding: 0 8px; }
+  section table td:first-child { white-space: normal; }
+}
